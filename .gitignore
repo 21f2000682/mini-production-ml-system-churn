@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+data/raw/*
+!data/raw/README.md
+data/raw/dataset.csv
+data/processed/*.csv
+artifacts/*.joblib
+artifacts/reference_profile.json
+!artifacts/README.md
+.env
+__pycache__/
+outputs/*.csv
+outputs/*.json

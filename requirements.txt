@@ -1,0 +1,8 @@
+fastapi
+joblib
+numpy>=2.5.5
+pandas>=3.1.2
+pydantic
+scikit-learn>=1.9.1
+uvicorn[standard]
+requests

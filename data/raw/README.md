@@ -1,0 +1,1 @@
+Local case data: IBM Telco Customer Churn. Keep the CSV out of public Git. Download the dataset from the Kaggle source linked in the project README and place it at dataset.csv if setting up a fresh clone.
